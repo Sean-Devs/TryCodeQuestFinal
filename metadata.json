@@ -1,0 +1,6 @@
+{
+  "name": "TryCodeQuest",
+  "description": "Learn HTML, CSS, and JavaScript with fun interactive lessons. Level up from 1 to 250, grow your 2D character, unlock armor upgrades every 50 levels, and compare scores on the leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
